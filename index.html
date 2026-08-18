@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一个页面</title>
+    <style>
+        /* ===== 页面样式 ===== */
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 50px 60px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 28px;
+            color: #333333;
+            margin: 0 0 30px 0;
+        }
+
+        button {
+            font-size: 18px;
+            font-family: inherit;
+            color: #ffffff;
+            background: #667eea;
+            border: none;
+            border-radius: 30px;
+            padding: 12px 40px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #5a6fd6;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1 id="text">你好，我是初学者！</h1>
+        <button onclick="changeText()">点我</button>
+    </div>
+
+    <script>
+        // ===== 点击按钮后改变文字 =====
+        function changeText() {
+            document.getElementById("text").innerText = "你点了我，真棒！继续加油 🎉";
+        }
+    </script>
+</body>
+</html>
